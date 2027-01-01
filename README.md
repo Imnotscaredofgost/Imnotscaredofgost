@@ -1,40 +1,40 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Minimalist Himalayan ridgelines editorial banner" width="100%" />
+  <img src="assets/banner.jpg" alt="Dark wireframe Himalayan ridgelines banner" width="100%" />
 </p>
 
 <h1 align="center">Narayan Bhandari</h1>
 
 <p align="center">
-  <strong>Developer &amp; Builder · Nepal</strong><br />
-  Learning in public, practicing Git, and building clean projects on the web.
+  <code>Software Engineer &amp; HTML Developer · Nepal</code><br />
+  Building clean, semantic, high-performance software for the web.
 </p>
 
 <p align="center">
-  <a href="https://imnotscaredofgost.github.io/"><strong>View Live Portfolio &rarr;</strong></a>
+  <a href="https://imnotscaredofgost.github.io/"><strong>./view-portfolio &rarr;</strong></a>
 </p>
 
 ---
 
-### About Me
+### `whoami`
 
-- Based in **Nepal**
-- Currently building web foundations with **HTML, CSS, and JavaScript**
-- Sharing experiments and open-source progress directly on GitHub
+- **Role:** Software Engineer & HTML Developer
+- **Location:** Nepal
+- **Focus:** Semantic HTML5, accessible interfaces, responsive CSS, JavaScript, and disciplined Git workflows
 
-### Repositories
+### Core Stack
 
-| Project | Description |
+`HTML5` &nbsp;·&nbsp; `Semantic Markup` &nbsp;·&nbsp; `Accessibility (WCAG)` &nbsp;·&nbsp; `CSS3` &nbsp;·&nbsp; `JavaScript (ES6+)` &nbsp;·&nbsp; `Git & GitHub`
+
+### Featured Repositories
+
+| Repository | Description |
 | :--- | :--- |
-| **[Imnotscaredofgost.github.io](https://github.com/Imnotscaredofgost/Imnotscaredofgost.github.io)** | Personal portfolio website with live GitHub repository sync — [Live Site](https://imnotscaredofgost.github.io/) |
-| **[Narayan-Bhandari-87](https://github.com/Imnotscaredofgost/Narayan-Bhandari-87)** | My first Git repository marking the start of my version control journey |
-
-### Currently Exploring
-
-`HTML5` &nbsp;·&nbsp; `CSS3` &nbsp;·&nbsp; `JavaScript` &nbsp;·&nbsp; `Git & GitHub`
+| **[Imnotscaredofgost.github.io](https://github.com/Imnotscaredofgost/Imnotscaredofgost.github.io)** | Dark hacker-themed Software Engineer & HTML Developer portfolio — [Live Site](https://imnotscaredofgost.github.io/) |
+| **[Narayan-Bhandari-87](https://github.com/Imnotscaredofgost/Narayan-Bhandari-87)** | First Git repository documenting version control fundamentals on GitHub |
 
 ---
 
 <p align="center">
-  <a href="https://imnotscaredofgost.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://imnotscaredofgost.github.io/">Live Portfolio</a> &nbsp;·&nbsp;
   <a href="https://github.com/Imnotscaredofgost?tab=repositories">All Repositories</a>
 </p>
